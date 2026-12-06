@@ -1,3 +1,5 @@
+<img width="1376" height="768" alt="1000173615" src="https://github.com/user-attachments/assets/75653f81-2128-49ce-b894-ee96ed05af5a" />
+
 # IFVG v2.0 – 3D-EW-Resilienz, Signatursteuerung & Evasive Governance
 
 > **Validierte Testumgebung:** 3D-Simulation (ArduPilot SITL / MAVLink / Mission Planner)  
