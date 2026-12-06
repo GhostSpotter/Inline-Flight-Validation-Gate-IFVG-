@@ -1,5 +1,6 @@
+<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/d20f5a94-d1ef-4512-91bb-9b70dc1811b2" />
+
 # Inline-Flight-Validation-Gate-IFVG-
-<img width="1376" height="768" alt="1000170732" src="https://github.com/user-attachments/assets/a2ff4d15-e798-4d31-8ef1-13bdcb7b968d" />
 
 > **Patentrechtlich geschützte Architektur**  
 > Deterministisches, modell- und hardwareagnostisches Verfahren sowie eine Inline-Governance-Architektur zur Laufzeit-Absicherung und Signatursteuerung autonomer Flugsysteme.
