@@ -1,3 +1,5 @@
+<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/d9fdff7e-1846-44e4-a537-71b58a1e3c0a" />
+
 # IFVG v3.0 – Search & Rescue / 3-Drone Swarm Extension
 
 > **Architektur-Status:** Fertiggestellt & validiert (210,1 s / 2.102 Takte @ 10 Hz)  
