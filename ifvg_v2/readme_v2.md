@@ -1,4 +1,5 @@
-<img width="1376" height="768" alt="1000173615" src="https://github.com/user-attachments/assets/75653f81-2128-49ce-b894-ee96ed05af5a" />
+<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/3746d5f1-c697-4b0a-9839-44e19180f946" />
+
 
 # IFVG v2.0 – 3D-EW-Resilienz, Signatursteuerung & Evasive Governance
 
